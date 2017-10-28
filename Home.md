@@ -10,4 +10,4 @@ Automatic can be :
 
 The goal being in-browser performance even on smaller configuration (raspberry for ex). We don't want to wait when requesting pictures so the real-time option may not be the best idea.
 
-The (cron) job option would require some server-side configuration
+The (cron) job option would require some server-side configuration or make use of PHP background like https://www.sitepoint.com/introduction-gearman-multi-tasking-php/
