@@ -9,3 +9,5 @@ Automatic can be :
 - real-time at first album/picture request.
 
 The goal being in-browser performance even on smaller configuration (raspberry for ex). We don't want to wait when requesting pictures so the real-time option may not be the best idea.
+
+The (cron) job option would require some server-side configuration
